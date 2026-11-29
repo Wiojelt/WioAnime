@@ -23,16 +23,16 @@
     "fileHash": "sha256-7407f129f50e7c67a0e8c14a70be1662f45afb9378ed4dd708965cb506660fc4"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/Anizium.cs3?v=c46959e6b88d",
-    "status": 3,
-    "version": 1,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/Anizium.cs3?v=f0b72d428ffe",
+    "status": 1,
+    "version": 2,
     "name": "Anizium",
     "internalName": "Anizium",
     "authors": [
       "Wiojelt"
     ],
     "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
-    "fileSize": 94972,
+    "fileSize": 131591,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -42,7 +42,8 @@
     ],
     "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-c46959e6b88dac701150b446d7d7b6551b7a9c5a010000903796dac615a92659"
+    "fileHash": "sha256-f0b72d428ffe9198021f01c5956b3f0f3caa59c6b2dab6bb5e36cee244fe7add",
+    "hash": "f0b72d428ffe9198021f01c5956b3f0f3caa59c6b2dab6bb5e36cee244fe7add"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AsyaAnimeleri.cs3?v=f7801ed2acab",
@@ -222,7 +223,6 @@
     "iconUrl": "https://anizm.com.tr/images/logo_128x128.png",
     "apiVersion": 1,
     "fileHash": "sha256-b7d62ac59f41752ca0baa165e1f6b0d83f2880991cd0bc776f88fb3aa3d455f3",
-    "filesize": 113819,
     "hash": "b7d62ac59f41752ca0baa165e1f6b0d83f2880991cd0bc776f88fb3aa3d455f3"
   }
 ]
