@@ -114,16 +114,16 @@
     "fileHash": "sha256-985875e131fce17cfd0ad0904dd1265ba5d4f8cae6b99bba13e480de503c05cf"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TurkAnime.cs3?v=16e5d1b5062b",
-    "status": 0,
-    "version": 8,
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/TurkAnime.cs3?v=c0414e91cd83",
+    "status": 1,
+    "version": 9,
     "name": "TürkAnime (o7)",
     "internalName": "TurkAnime",
     "authors": [
       "Wiojelt"
     ],
     "description": "TurkAnime · Anime sağlayıcısı",
-    "fileSize": 84423,
+    "fileSize": 125634,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -132,9 +132,10 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.turkanime.tv&sz=128",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=turkanime.to&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-16e5d1b5062bd933f8f765f184f285f661611a62e3c095591ced5de035b2d98c"
+    "fileHash": "sha256-c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523",
+    "hash": "c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AniArsiv.cs3?v=a7d810e4251f",
