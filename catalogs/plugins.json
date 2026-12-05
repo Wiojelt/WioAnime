@@ -147,7 +147,7 @@
       "Wiojelt"
     ],
     "description": "AniArşiv · Güncel ve klasik anime arşivi, Türkçe altyazı",
-    "fileSize": 110540,
+    "fileSize": 115289,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -157,7 +157,8 @@
     ],
     "iconUrl": "https://aniarsiv.com/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-a7d810e4251f671641eb91498e505b8e433b0acbd79e8599e8caaa274541e80e"
+    "fileHash": "sha256-61ee5a97c0f4284dde125323050cbce9a25b9a4948c20ab92b1feb947fa9d369",
+    "hash": "61ee5a97c0f4284dde125323050cbce9a25b9a4948c20ab92b1feb947fa9d369"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TrAnimeIzle.cs3?v=26083e697666",
