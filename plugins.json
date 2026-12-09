@@ -23,16 +23,16 @@
     "fileHash": "sha256-7407f129f50e7c67a0e8c14a70be1662f45afb9378ed4dd708965cb506660fc4"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/Anizium.cs3?v=cab08f7b3ee7",
+    "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/Anizium.cs3?v=dcf7907863f6_1796845417",
     "status": 3,
-    "version": 3,
+    "version": 4,
     "name": "Anizium",
     "internalName": "Anizium",
     "authors": [
       "Wiojelt"
     ],
     "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
-    "fileSize": 136137,
+    "fileSize": 136934,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -42,8 +42,8 @@
     ],
     "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
     "apiVersion": 1,
-    "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
-    "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6"
+    "fileHash": "sha256-dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d",
+    "hash": "dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d"
   },
   {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AsyaAnimeleri.cs3?v=f7801ed2acab",
@@ -69,16 +69,16 @@
     "fileHash": "sha256-f7801ed2acab1f00d5ab24d3c9fce24c9246f1e24e440ea7a801841ebb8e7b2f"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/Deokwave.cs3?v=6accd7841331",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/Deokwave.cs3?v=60b7bd94d206_1796845417",
     "status": 3,
-    "version": 13,
+    "version": 14,
     "name": "Deokwave",
     "internalName": "Deokwave",
     "authors": [
       "Wiojelt"
     ],
     "description": "Deokwave · 4K Ultra HD anime sağlayıcısı",
-    "fileSize": 132083,
+    "fileSize": 137573,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -88,19 +88,20 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=deokwave.com&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6"
+    "fileHash": "sha256-60b7bd94d2066cabd19e93212854b7e6e6b8c25236051eea0445ee9c35d49402",
+    "hash": "60b7bd94d2066cabd19e93212854b7e6e6b8c25236051eea0445ee9c35d49402"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TRanimaci.cs3?v=985875e131fc",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/TRanimaci.cs3?v=bf0cf14be4b8_1796845417",
     "status": 3,
-    "version": 10,
+    "version": 11,
     "name": "TRanimaci",
     "internalName": "TRanimaci",
     "authors": [
       "Wiojelt"
     ],
     "description": "TRanimaci · Anime sağlayıcısı",
-    "fileSize": 111632,
+    "fileSize": 123144,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -111,7 +112,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=tranimaci.com&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-985875e131fce17cfd0ad0904dd1265ba5d4f8cae6b99bba13e480de503c05cf"
+    "fileHash": "sha256-bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541",
+    "hash": "bf0cf14be4b83762c2b3226f2ba19fc6ec823d5a4af0fc6c1cfad83b669a1541"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/TurkAnime.cs3?v=c0414e91cd83",
@@ -205,16 +207,16 @@
     "fileHash": "sha256-aadca9c73a48bd8020d586daa57d9e3665e0354b6f9af87e70617e1cdf14b4a4"
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AnizmProvider.cs3?v=b7d62ac59f41",
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/anime/AnizmProvider.cs3?v=27ff4d4a9917_1796845417",
     "status": 3,
-    "version": 24,
+    "version": 25,
     "name": "Anizm",
     "internalName": "AnizmProvider",
     "authors": [
       "Wiojelt"
     ],
     "description": "Anizm (anizm.com.tr) · 30 kategori, son bölümler ve HD oynatıcı",
-    "fileSize": 113819,
+    "fileSize": 122533,
     "repositoryUrl": "https://github.com/Wiojelt/WioAnime",
     "language": "tr",
     "tvTypes": [
@@ -224,7 +226,7 @@
     ],
     "iconUrl": "https://anizm.com.tr/images/logo_128x128.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b7d62ac59f41752ca0baa165e1f6b0d83f2880991cd0bc776f88fb3aa3d455f3",
-    "hash": "b7d62ac59f41752ca0baa165e1f6b0d83f2880991cd0bc776f88fb3aa3d455f3"
+    "fileHash": "sha256-27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d",
+    "hash": "27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d"
   }
 ]
